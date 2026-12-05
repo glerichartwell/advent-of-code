@@ -1,0 +1,17 @@
+{
+  "name": "advent-of-code-2026",
+  "version": "1.0.0",
+  "description": "Advent of Code 2026 Solutions",
+  "license": "MIT",
+  "author": "Eric Hartwell",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
